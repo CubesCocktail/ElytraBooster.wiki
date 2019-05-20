@@ -67,7 +67,7 @@ The following parameters will be listed with the format <code>parameterName: par
 *cooldownType:enum*
 *shape:enum*
 *measures:String
-*trail:enum*
+*[[Trails|trail:enum*]]
 *cooldown:int*
 *sorter:enum*
 *portalsUnion:List<String>
