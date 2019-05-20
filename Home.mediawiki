@@ -113,7 +113,6 @@ The following parameters will be listed with the format <code>parameterName: par
 === config.yml ===
 config.yml is a simple file that only presents three parameters
 
-
   #If it is true, the plugin will send data to bstats, for statistical purposes
   metrics: true
   
