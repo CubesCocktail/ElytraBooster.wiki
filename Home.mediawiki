@@ -111,9 +111,12 @@ The following parameters will be listed with the format <code>parameterName: par
 == Configuration Files ==
 
 === config.yml ===
-config.yml is a simple file that only presents two parameters
+config.yml is a simple file that only presents three parameters
 
 
+  #If it is true, the plugin will send data to bstats, for statistical purposes
+  metrics: true
+  
   #The interval between the drawing of two outlines
   portalOutlineInterval: 4
   
