@@ -22,6 +22,12 @@ As everything that's amazing, portal life comes to an end, sad but true. To dele
 
 == Modifying a portal ==
 
+=== /eb set Command ===
+
 You can modify portal parameters ingame throught the command <code>/eb set [id] [param:value,...]</code>, thanks to this command you can modify completely a portal throught just one command! <code>[id]</code> is the name of the portal to modify, while <code>[param:value,...]</code> id the list of the couples of param:value that will be modified. An example of a correct set command is:
 :<code>/eb set examplePortalId axis:y,initialVelocity:2.5,boostDuration:50</code>
 Some parameters can't be modified due to the complexity of their values, the parameters that can be modified throught the set command are outlined by * in the following list of parameters.
+
+=== Modify portals.yml ===
+
+To modify the portal parameters directly in the portals.yml configuration file you need to strictly follow the yml syntax, or the plugin won't be able to load the portals from the configuration. It's recommended to take a backup of a good portals.yml file before making massive modifications.
