@@ -71,3 +71,40 @@ The following parameters will be listed with the format <code>parameterName: par
 *cooldown:int*
 *sorter:enum*
 *portalsUnion:List<String>
+
+== List of Permissions ==
+*eb.*:
+    description: Wildcard ElytraBooster permission
+    default: op
+**eb.portals.*:
+    description: Wildcard portal usage permission
+    default: true
+***eb.portals.boost:
+    default: true
+**eb.admin.*:
+    description: Wildcard portal editing permission
+    default: op
+***eb.admin.create:
+    description: Portal creation permission
+    default: op
+***eb.admin.delete:
+    description: Portal deletion permission
+    default: op
+***eb.admin.help:
+    description: Show help message permission
+    default: op
+***eb.admin.list:
+    description: List existing portals permission
+    default: op
+***eb.admin.move:
+    description: Portal moving permission
+    default: op
+***eb.admin.near:
+    description: List near portals permissio
+    default: op
+***eb.admin.reload: 
+    description: Reload plugin data permission
+    default: op
+***eb.admin.set:
+    description: Set portal parameters
+    default: op
