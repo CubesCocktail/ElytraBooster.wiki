@@ -108,3 +108,24 @@ The following parameters will be listed with the format <code>parameterName: par
 ***eb.admin.set:
     description: Set portal parameters
     default: op
+== Configuration Files ==
+
+=== config.yml ===
+config.yml is a simple file that only presents two parameters
+
+
+  #The interval between the drawing of two outlines
+  portalOutlineInterval: 4
+  
+  #The interval between two searches by the portal for players passing inside
+  portalCheckInterval: 1
+
+=== portals.yml ===
+portals.yml is a file that will store the informations about every portal that will be loaded in the server, the modification of this file is suggested only after taking a backup of it.
+The example of a portals.yml file is:
+  portal1:
+    world: world
+    x: -129.0
+    y: 154.0
+    z: 137.0
+    ...
