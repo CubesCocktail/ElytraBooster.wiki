@@ -31,3 +31,43 @@ Some parameters can't be modified due to the complexity of their values, the par
 === Modify portals.yml ===
 
 To modify the portal parameters directly in the portals.yml configuration file you need to strictly follow the yml syntax, or the plugin won't be able to load the portals from the configuration. It's recommended to take a backup of a good portals.yml file before making massive modifications.
+
+=== /eb move Command ===
+
+You can simply move a portal using the command <code>/eb move [id] <x> <y> <z></code>, the parameters written inside angle brackets are optional. If present the new portal center point will be the point of the optional parameters, else the portal center point will be moved to the player that is executing the command location.
+
+== List of Commands ==
+
+*<code>/eb help [page]</code> Print the help message.
+*<code>/eb list[page]</code> List portals, use argument [page] to print other pages.
+*<code>/eb create [id]</code> Create a new portal.
+*<code>/eb delete [id]</code> Deletes the given portal.
+*<code>/eb move [id] <x> <y> <z></code> Move the portal to your location or to the given coords, if present.
+*<code>/eb set [id] [param:value,...]</code> Sets the params to the values given in input.
+*<code>/eb near [radius]</code> List all the portals within [radius] blocks.
+*<code>/eb reload</code> Reloads ElytraBooster configs.
+
+== List of Parameters ==
+The following parameters will be listed with the format <code>parameterName: parameterType</code>, if some parameters need more informations or are enum types, they will contain a link where all the useful informations can be found.
+
+- * means that this parameter can be modified throught the (set command
+
+- <sup>!</sup> means that this parameter is required to be in portals.yml
+
+*isBlockOutline:boolean*
+*world:String<sup>!</sup>
+*x:double<sup>!</sup>
+*y:double<sup>!</sup>
+*z:double<sup>!</sup>
+*axis:char*
+*initialVelocity:double*
+*finalVelocity:double*
+*boostDuration:int*
+*outlineType:enum*
+*cooldownType:enum*
+*shape:enum*
+*measures:String<sup>!</sup>
+*trail:enum*
+*cooldown:int*
+*sorter:enum*
+*portalsUnion:List<String>
