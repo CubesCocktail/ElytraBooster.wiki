@@ -1,0 +1,19 @@
+
+== Getting Started ==
+
+=== Install the plugin ===
+
+To start using the plugin just download ElytraBooster.jar, open your server folder and put the file in the plugins folder. After this you can reload the server, or enable the plugin using Plugman, and you will be able to use ElytraBooster at its fullest!
+
+=== Create a portal ===
+
+To create a portal you just need to type the command <code>/eb create [id]</code> as a player.
+In this way you will create a portal named <code>[id]</code> at your location having basic configurations. Note that to create portals you need the permission <code>eb.admin.create</code> , that is set to true by default for opped players.
+
+=== Using a portal ===
+
+To use a portal you need to pass throught it while gliding with an elytra, in this way you will be boosted, you can ever regain the momentum you were constantly losing before, cool, isn't it? Just note that the players need to have the permission <code>eb.portals.boost</code> to be boosted, this permission is set to true by default.
+
+=== Delete a portal ===
+
+As everything that's amazing, portal life comes to an end, sad but true. To delete a portal you need to type the command <code>/eb delete [id]</code> , where <code>[id]</code> is the name of the portal you want to delete. To use this command you need the permission <code>eb.admin.delete</code>.
