@@ -9,4 +9,4 @@ Four type of trails are currently available:
 <code>trail: none</code> will completely disable the trails for a certain portal
 
 === trail ===
-<code>trail: simple[:particle]</code> will create behind you a simple trail, the default particle is FIREWORKS_SPARK, but you can chenge it simply by adding the argument [:particle] after simple, for example if you want to use flame particles you can write <code>trail: simple:FLAME</code> Full list of particles can be found [[https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html|here]]
+<code>trail: simple[:particle]</code> will create behind you a simple trail, the default particle is FIREWORKS_SPARK, but you can chenge it simply by adding the argument [:particle] after simple, for example if you want to use flame particles you can write <code>trail: simple:FLAME</code> Full list of particles can be found [https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html here]
