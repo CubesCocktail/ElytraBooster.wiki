@@ -60,9 +60,9 @@ The following parameters will be listed with the format <code>parameterName: par
 *y:double<sup>!</sup>
 *z:double<sup>!</sup>
 *axis:char*
-*initialVelocity:double*
-*finalVelocity:double*
-*boostDuration:int*
+*[[Boost Velocity|initialVelocity:double*]]
+*[[Boost Velocity|finalVelocity:double*]]
+*[[Boost Velocity|boostDuration:int*]]
 *outlineType:enum*
 *cooldownType:enum*
 *[[Shape-and-Measures |shape:enum*]]
