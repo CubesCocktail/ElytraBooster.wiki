@@ -104,8 +104,8 @@ portals.yml
   - [initialVelocity:double\*](Boost_Velocity "wikilink")
   - [finalVelocity:double\*](Boost_Velocity "wikilink")
   - [boostDuration:int\*](Boost_Velocity "wikilink")
-  - outlineType:enum\*
-  - cooldownType:enum\*
+  - [outlineType:enum\*](Outlines "wikilink")
+  - [cooldownType:enum\*](Outlines "wikilink")
   - [shape:enum\*](Shape-and-Measures "wikilink")
   - [measures:String](Shape-and-Measures "wikilink")
   - [trail:enum\*](Trails "wikilink")
