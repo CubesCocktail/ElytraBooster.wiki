@@ -6,24 +6,24 @@ There are currently four types of shapes available for portals:
 *Triangle
 
 === Circle portals ===
-Circle portals are the default shape of portals, but they can be created too by adding to a portal (in the portals.yml config), the following parameter:
+Circle portals are the default shape of portals, but they can be created too by adding to a portal (in the portals.yml config), the following parameter:<br>
 <code>shape: circle</code>
 
-The circle portals need a measure string formatted in this way:
+The circle portals need a measure string formatted in this way:<br>
 <code>measures: [radius]</code>
 
 === Square portals ===
-Square portals can be created by adding to a portal configuration the following parameter:
+Square portals can be created by adding to a portal configuration the following parameter:<br>
 <code>shape: square</code>
 
-Square portals need a measure string formatted in this way:
+Square portals need a measure string formatted in this way:<br>
 <code>measures: [halflength]</code>
 
 === Rectangle portals ===
-Rectangle portals can be created by adding to a portal configuration the following parameter:
+Rectangle portals can be created by adding to a portal configuration the following parameter:<br>
 <code>shape: rectangle</code>
 
-Rectangle portals need a measure string formatted in this way:
+Rectangle portals need a measure string formatted in this way:<br>
 <code>measures: [halflength];[halfheight]</code>
 
 === Triangle portals ===
