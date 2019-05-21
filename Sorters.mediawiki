@@ -3,11 +3,11 @@ There are two available sorters:
 *closing
 *random
 === Closing ===
-The closing sorter is the default sorter used in portals, it can be enabled too by adding to a portal the parameter:
-<code>sorter: closing</code>
+The closing sorter is the default sorter used in portals, it can be enabled too by adding to a portal the parameter:<br>
+<code>sorter: closing</code><br>
 The cooldown animation will be displayed as an initial spot of outlineType that grows in both ways, till he fills the entire outline.
 
 === Random ===
-The random sorter will shuffle the list of point, it can be enabled by adding to a portal the parameter:
-<code>sorter: random</code>
+The random sorter will shuffle the list of point, it can be enabled by adding to a portal the parameter:<br>
+<code>sorter: random</code><br>
 The cooldown animation consists in the outline points that are randomly transformed in the outlineType till it fills the outline.
