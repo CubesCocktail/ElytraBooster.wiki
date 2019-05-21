@@ -65,8 +65,8 @@ The following parameters will be listed with the format <code>parameterName: par
 *boostDuration:int*
 *outlineType:enum*
 *cooldownType:enum*
-*shape:enum*
-*[[Shape_and_Measures |measures:String]]
+*[[Shape-and-Measures |shape:enum*]]
+*[[Shape-and-Measures |measures:String]]
 *[[Trails|trail:enum*]]
 *cooldown:int*
 *sorter:enum*
