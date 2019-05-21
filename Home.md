@@ -89,7 +89,7 @@ parameterType`, if some parameters need more informations or are enum
 types, they will contain a link where all the useful informations can be
 found.
 
-\- \* means that this parameter can be modified throught the (set
+\- \* means that this parameter can be modified throught the /set
 command
 
 \- <sup>\!</sup> means that this parameter is required to be in
@@ -107,7 +107,7 @@ portals.yml
   - [outlineType:enum\*](Outlines "wikilink")
   - [cooldownType:enum\*](Outlines "wikilink")
   - [shape:enum\*](Shape-and-Measures "wikilink")
-  - [measures:String](Shape-and-Measures "wikilink")
+  - [measures:String*](Shape-and-Measures "wikilink")
   - [trail:enum\*](Trails "wikilink")
   - cooldown:int\*
   - [sorter:enum\*](Sorters "wikilink")
