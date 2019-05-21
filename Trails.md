@@ -1,10 +1,10 @@
 Trails are awesome particle effects that will come out from you during a
 portal boost process. Four type of trails are currently available:
 
-  - none
-  - simple
-  - helix
-  - rainbow
+  - *none*
+  - *simple*
+  - *helix*
+  - *rainbow*
 
 ### none
 
