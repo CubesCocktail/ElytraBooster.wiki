@@ -8,4 +8,3 @@ boostDuration, initialVelocity and finalVelocity.
     boost process
 
 The velocity multiplier is computed every tick with the formula:
-![](https://ibb.co/nbRc778)
