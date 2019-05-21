@@ -4,7 +4,6 @@ There are currently four types of shapes available for portals:
 *Square
 *Rectangle
 *Triangle
-
 === Circle portals ===
 Circle portals are the default shape of portals, but they can be created too by adding to a portal (in the portals.yml config), the following parameter:<br>
 <code>shape: circle</code>
