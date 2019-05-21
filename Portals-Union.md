@@ -13,11 +13,11 @@ following parameter:
 However, the syntax of the portals that are passed to the portalsUnion
 are quite different than usual; to define a union portal you just need
 to write a string formatted this way:  
-`- portalShape:centerX:centerY:centerZ:portalMeasures:isIntersecate`  
-Where [portalShape](Shape-and-Measures "wikilink") is the shape of the
-portal, centerX/Y/Z are the coord of the center of the portal,
-[portalMeasures](Shape-and-Measures "wikilink") is a valid string
-associated with the portalShape, and isIntersecate is a boolean
+`- *portalShape:centerX:centerY:centerZ:portalMeasures:isIntersecate*`  
+Where [*portalShape*](Shape-and-Measures "wikilink") is the shape of the
+portal, *centerX/Y/Z* are the coord of the center of the portal,
+[*portalMeasures*](Shape-and-Measures "wikilink") is a valid string
+associated with the *portalShape*, and *isIntersecate* is a boolean
 (true/false), that if it's true, will intersecate the portals, if it's
 false, will unite them.
 
