@@ -12,7 +12,7 @@ portal boost process. Four type of trails are currently available:
 
 ### trail
 
-`trail: simple[:particle]` will create behind you a simple trail, the
+`trail: simple[;particle]` will create behind you a simple trail, the
 default particle is FIREWORKS\_SPARK, but you can chenge it simply by
 adding the argument \[;particle\] after simple, for example if you want
 to use flame particles you can write `trail: simple;FLAME` Full list of
