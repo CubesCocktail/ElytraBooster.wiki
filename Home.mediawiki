@@ -69,8 +69,8 @@ The following parameters will be listed with the format <code>parameterName: par
 *[[Shape-and-Measures |measures:String]]
 *[[Trails|trail:enum*]]
 *cooldown:int*
-*sorter:enum*
-*portalsUnion:List<String>
+*[[Sorters|sorter:enum*]]
+*portalsUnion:List
 
 == List of Permissions ==
 *eb.*:
