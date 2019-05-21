@@ -5,4 +5,3 @@ The velocity of the boost depends on three portal parameters: boostDuration, ini
 *finalVelocity is the velocity multiplier applied at the end of the boost process
 
 The velocity multiplier is computed every tick with the formula:<br>
-[[https://imgur.com/a/klHgXFl]]
