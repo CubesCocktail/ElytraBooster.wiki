@@ -70,7 +70,7 @@ The following parameters will be listed with the format <code>parameterName: par
 *[[Trails|trail:enum*]]
 *cooldown:int*
 *[[Sorters|sorter:enum*]]
-*portalsUnion:List
+*[[Portals Union|portalsUnion:List]]
 
 == List of Permissions ==
 *eb.*:
