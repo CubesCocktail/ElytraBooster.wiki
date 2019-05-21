@@ -3,6 +3,7 @@ There are three available sorters:
 *closing
 *random
 *none
+
 === Closing ===
 The closing sorter is the default sorter used in portals, it can be enabled too by adding to a portal the parameter:<br>
 <code>sorter: closing</code><br>
