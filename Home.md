@@ -95,21 +95,21 @@ command
 \- <sup>\!</sup> means that this parameter is required to be in
 portals.yml
 
-  - isBlockOutline:boolean\*
-  - world:String<sup>\!</sup>
-  - x:double<sup>\!</sup>
-  - y:double<sup>\!</sup>
-  - z:double<sup>\!</sup>
-  - axis:char\*
+  - world:String<sup>\!</sup> world where the portal is
+  - x:double<sup>\!</sup> x coord of the portal center
+  - y:double<sup>\!</sup> y coord of the portal center
+  - z:double<sup>\!</sup> z coord of the portal center
+  - axis:char\* defines the axis ot the portal
   - [initialVelocity:double\*](Boost_Velocity "wikilink")
   - [finalVelocity:double\*](Boost_Velocity "wikilink")
   - [boostDuration:int\*](Boost_Velocity "wikilink")
+  - [isBlockOutline:boolean\*](Outlines "wikilink")
   - [outlineType:enum\*](Outlines "wikilink")
   - [cooldownType:enum\*](Outlines "wikilink")
   - [shape:enum\*](Shape-and-Measures "wikilink")
   - [measures:String*](Shape-and-Measures "wikilink")
   - [trail:enum\*](Trails "wikilink")
-  - cooldown:int\*
+  - cooldown:int\* duration of the cooldown of the portal
   - [sorter:enum\*](Sorters "wikilink")
   - [portalsUnion:List](Portals_Union "wikilink")
 
