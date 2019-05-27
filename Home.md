@@ -81,6 +81,8 @@ the player that is executing the command location.
     in input.
   - `/eb near [radius]` List all the portals within \[radius\] blocks.
   - `/eb reload` Reloads ElytraBooster configs.
+  - `/eb disable [id]` Disable the portal named \[id\].
+  - `/eb enable[id]` Enablethe portal named \[id\].
 
 ## List of Parameters
 
