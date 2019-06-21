@@ -96,3 +96,17 @@ portals.yml file is:
 `   y: 154.0`  
 `   z: 137.0`  
 `   ...`
+
+### spawners.yml
+
+spawners.yml is a file that will store the informations about every
+spawnerthat will be loaded in the server, the modification of this file
+is suggested only after taking a backup of it. The example of a
+spawner.yml file is:
+
+` spawner1:`  
+`   world: world`  
+`   x: -129.0`  
+`   y: 154.0`  
+`   z: 137.0`  
+`   ...`
