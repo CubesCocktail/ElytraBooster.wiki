@@ -27,6 +27,10 @@ command you need the permission `eb.admin.delete`.
 
 ## Modifying a spawner
 
+### /eb spawner list/near
+
+You can modify spawner parameters ingame throught a really comfy GUI that will be opened throught the commands /eb spawner list/near: these commands will open an inventory where all the selected spawners will be listed, from here with a left click you will enter the spawner settings panel, where you will be able to modify every parameter throught some clicks.
+
 ### /eb spawner set Command
 
 You can modify spawner parameters ingame throught the command `/eb spawner set
