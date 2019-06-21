@@ -46,7 +46,7 @@ set command is:
 
 The parameters that can be modified throught the set command are
 outlined by \* in the [following list of
-parameters](Home#List_of_Parameters "wikilink").
+parameters](Spawners#List_of_Parameters "wikilink").
 
 ### Modify spawners.yml
 
