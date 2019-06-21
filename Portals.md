@@ -17,7 +17,7 @@ for opped players.
 To use a portal you need to pass throught it while gliding with an
 elytra, in this way you will be boosted, you can ever regain the
 momentum you were constantly losing before, cool, isn't it? Just note
-that the players need to have the permission `eb.portals.boost` to be
+that the players need to have the permission `eb.booster.boost` to be
 boosted, this permission is set to true by default.
 
 ### Delete a portal
@@ -29,7 +29,7 @@ command you need the permission `eb.admin.delete`.
 
 ## Modifying a portal
 
-### /eb set Command
+### /eb portal set Command
 
 You can modify portal parameters ingame throught the command `/eb portal set
 [id] [param:value,...]`, thanks to this command you can modify
@@ -42,8 +42,7 @@ set command is:
     `/eb portal set examplePortalId
     axis:y,initialVelocity:2.5,boostDuration:50`
 
-Some parameters can't be modified due to the complexity of their values,
-the parameters that can be modified throught the set command are
+The parameters that can be modified throught the set command are
 outlined by \* in the [following list of
 parameters](Home#List_of_Parameters "wikilink").
 
