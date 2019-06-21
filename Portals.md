@@ -46,10 +46,6 @@ set command is:
     `/eb portal set examplePortalId
     axis:y,initialVelocity:2.5,boostDuration:50`
 
-The parameters that can be modified throught the set command are
-outlined by \* in the [following list of
-parameters](Home#List_of_Parameters "wikilink").
-
 ### Modify portals.yml
 
 To modify the portal parameters directly in the portals.yml
