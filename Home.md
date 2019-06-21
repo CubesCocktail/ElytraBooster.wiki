@@ -7,6 +7,13 @@ server folder and put the file in the plugins folder. After this you can
 reload the server, or enable the plugin using Plugman, and you will be
 able to use ElytraBooster at its fullest\!
 
+### Work with Boosters
+
+The concept of Boosters has been introduced in v1.2: a Booster is a general object that boosts a player flying with elytra. There are two types of Boosters available:
+
+- Portals
+- Spawners
+
 ## List of Permissions
 
   - eb.\*:
