@@ -2,7 +2,7 @@
 
 ### Create a portal
 
-To create a portal you just need to type the command `/eb create [id]`
+To create a portal you just need to type the command `/eb portal create [id]`
 as a player. In this way you will create a portal named `[id]` at your
 location having basic configurations. Note that to create portals you
 need the permission `eb.admin.create` , that is set to true by default
@@ -19,7 +19,7 @@ boosted, this permission is set to true by default.
 ### Delete a portal
 
 As everything that's amazing, portal life comes to an end, sad but true.
-To delete a portal you need to type the command `/eb delete [id]` ,
+To delete a portal you need to type the command `/eb portal delete [id]` ,
 where `[id]` is the name of the portal you want to delete. To use this
 command you need the permission `eb.admin.delete`.
 
@@ -27,7 +27,7 @@ command you need the permission `eb.admin.delete`.
 
 ### /eb set Command
 
-You can modify portal parameters ingame throught the command `/eb set
+You can modify portal parameters ingame throught the command `/eb portal set
 [id] [param:value,...]`, thanks to this command you can modify
 completely a portal throught just one command\! `[id]` is the name of
 the portal to modify, while `[param:value,...]` id the list of the
@@ -35,7 +35,7 @@ couples of param:value that will be modified. An example of a correct
 set command is:
 
   -   
-    `/eb set examplePortalId
+    `/eb portal set examplePortalId
     axis:y,initialVelocity:2.5,boostDuration:50`
 
 Some parameters can't be modified due to the complexity of their values,
@@ -51,29 +51,28 @@ plugin won't be able to load the portals from the configuration. It's
 recommended to take a backup of a good portals.yml file before making
 massive modifications.
 
-### /eb move Command
+### /eb portal move Command
 
-You can simply move a portal using the command ` /eb move [id]  `<x>` 
+You can simply move a portal using the command ` /eb portal move [id]  `<x>` 
  `<y>`   `<z>, the parameters written inside angle brackets are
 optional. If present the new portal center point will be the point of
 the optional parameters, else the portal center point will be moved to
 the player that is executing the command location.
 
-## List of Commands
+## List of Portal Commands
 
-  - `/eb help [page]` Print the help message.
-  - `/eb list[page]` List portals, use argument \[page\] to print other
+  - `/eb portal help [page]` Print the help message.
+  - `/eb portal list[page]` List portals, use argument \[page\] to print other
     pages.
-  - `/eb create [id]` Create a new portal.
-  - `/eb delete [id]` Deletes the given portal.
-  - ` /eb move [id]  `<x>`   `<y>`   `<z> Move the portal to your
+  - `/eb portal create [id]` Create a new portal.
+  - `/eb portal delete [id]` Deletes the given portal.
+  - ` /eb portal move [id]  `<x>`   `<y>`   `<z> Move the portal to your
     location or to the given coords, if present.
-  - `/eb set [id] [param:value,...]` Sets the params to the values given
+  - `/eb portal set [id] [param:value,...]` Sets the params to the values given
     in input.
-  - `/eb near [radius]` List all the portals within \[radius\] blocks.
-  - `/eb reload` Reloads ElytraBooster configs.
-  - `/eb disable [id]` Disable the portal named \[id\].
-  - `/eb enable [id]` Enablethe portal named \[id\].
+  - `/eb portal near [radius]` List all the portals within \[radius\] blocks.
+  - `/eb portal disable [id]` Disable the portal named \[id\].
+  - `/eb portal enable [id]` Enablethe portal named \[id\].
 
 ## List of Parameters
 
