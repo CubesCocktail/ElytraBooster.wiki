@@ -66,7 +66,7 @@ the player that is executing the command location.
   - `/eb spawner list` List portals.
   - `/eb spawner create [id]` Create a new spawner.
   - `/eb spawner delete [id]` Deletes the given spawner.
-  - ` /eb spawner move [id]  `<x>`   `<y>`   `<z> Move the spawner to your
+  - ` /eb spawner move [id]  `<x>`   `<y>`   `<z>` Move the spawner to your
     location or to the given coords, if present.
   - `/eb spawner set [id] [param:value,...]` Sets the params to the values given
     in input.
