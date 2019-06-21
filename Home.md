@@ -14,12 +14,12 @@ able to use ElytraBooster at its fullest\!
 `   description: Wildcard ElytraBooster permission`  
 `   default: op`
 
-  -   - eb.portals.\*:
+  -   - eb.boosters.\*:
 
 `   description: Wildcard portal usage permission`  
 `   default: true`
 
-  -   - eb.portals.boost:
+  -   - eb.boosters.boost:
 
 `   default: true`
 
