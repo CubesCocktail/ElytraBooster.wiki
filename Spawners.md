@@ -85,10 +85,10 @@ command
 \- <sup>\!</sup> means that this parameter is required to be in
 portals.yml
 
-  - world:String<sup>\!</sup> world where the portal is
-  - x:double<sup>\!</sup> x coord of the portal center
-  - y:double<sup>\!</sup> y coord of the portal center
-  - z:double<sup>\!</sup> z coord of the portal center
+  - world:String<sup>\!</sup> world where the spawner is
+  - x:double<sup>\!</sup> x coord of the spawner center
+  - y:double<sup>\!</sup> y coord of the spawner center
+  - z:double<sup>\!</sup> z coord of the spawner center
   - [initialVelocity:double\*](Boost_Velocity "wikilink")
   - [finalVelocity:double\*](Boost_Velocity "wikilink")
   - [boostDuration:int\*](Boost_Velocity "wikilink")
