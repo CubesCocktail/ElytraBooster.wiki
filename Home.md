@@ -11,8 +11,8 @@ able to use ElytraBooster at its fullest\!
 
 The concept of Boosters has been introduced in v1.2: a Booster is a general object that boosts a player flying with elytra. There are two types of Boosters available:
 
-- Portals
-- Spawners
+- [Portals](Portals "wikilink")
+- [Spawners](Spawners"wikilink")
 
 ## List of Permissions
 
