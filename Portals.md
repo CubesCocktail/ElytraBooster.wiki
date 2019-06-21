@@ -29,6 +29,10 @@ command you need the permission `eb.admin.delete`.
 
 ## Modifying a portal
 
+### /eb portal list/near
+
+You can modify portal parameters ingame throught a really comfy GUI that will be opened throught the commands /eb portal list/near: these commands will open an inventory where all the selected portals will be listed, from here with a left click you will enter the portal settings panel, where you will be able to modify every parameter throught some clicks.
+
 ### /eb portal set Command
 
 You can modify portal parameters ingame throught the command `/eb portal set
