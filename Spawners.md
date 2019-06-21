@@ -44,10 +44,6 @@ set command is:
     `/eb spawner set exampleSpawnerId
     minRadius:3.0,initialVelocity:2.5,boostDuration:50`
 
-The parameters that can be modified throught the set command are
-outlined by \* in the [following list of
-parameters](Spawners#List_of_Parameters "wikilink").
-
 ### Modify spawners.yml
 
 To modify the spawner parameters directly in the spawners.yml
