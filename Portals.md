@@ -1,3 +1,7 @@
+# Portals
+
+Portals are shaped objects that will boost the players passing inside it, they are actually really cool! They come in with interesting features and massive possibilities of customization, to discover everything about them read this wiki page carefully.
+
 ## Creating and deleting portals
 
 ### Create a portal
