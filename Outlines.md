@@ -31,6 +31,8 @@ parameter:
 In this case both *outlineType* and ''cooldownType **must be** particle
 values. All the available particles are listed
 \[here\](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
+You can set particle outline's speed by just appending to the *outlineType* or to the *cooldownType* a string having the following format: ` :double `, so the final result will be something like:
+`outlineType: FLAME:0.02`  
 
 ### No Outline
 
