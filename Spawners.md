@@ -95,5 +95,6 @@ portals.yml
   - [minRadius:double\*](Spawners_Range "wikilink")
   - [maxRadius:double\*](Spawners_Range "wikilink")
   - [maxEntities:int\*](Spawners_Range "wikilink")
+  - [entity:enum\*](Spawners_Range "wikilink")
   - [trail:enum\*](Trails "wikilink")
   - cooldown:int\* duration of the cooldown of the portal
