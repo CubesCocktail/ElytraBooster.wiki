@@ -14,6 +14,13 @@ The concept of Boosters has been introduced in v1.2: a Booster is a general obje
 - [Portals](Portals "wikilink")
 - [Spawners](Spawners "wikilink")
 
+## List of Commands
+
+  - `/eb help [page]` Print the help message.
+  - `/eb reload` Reloads ElytraBooster config files.
+  - `/eb portal help [page]` Print the portal help message.
+  - `/eb spawner help [page]` Print the spawner help message.
+
 ## List of Permissions
 
   - eb.\*:
