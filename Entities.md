@@ -2,6 +2,7 @@ Entities are the cool packages spawned by spawners. Two types of entities are cu
 
   - *firework*
   - *mushroom*
+  - *potion*
 
 ### firework
 
