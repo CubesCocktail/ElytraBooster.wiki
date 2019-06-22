@@ -10,3 +10,7 @@ Entities are the cool packages spawned by spawners. Two types of entities are cu
 ### mushroom
 
 `entity: mushroom` will spawn little Super Mario themed mushroom heads
+
+### potion
+
+`entity: potion` will spawn little speed potions
