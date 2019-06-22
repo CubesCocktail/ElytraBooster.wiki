@@ -92,9 +92,9 @@ portals.yml
   - [initialVelocity:double\*](Boost_Velocity "wikilink")
   - [finalVelocity:double\*](Boost_Velocity "wikilink")
   - [boostDuration:int\*](Boost_Velocity "wikilink")
-  - [minRadius:double\*](Spawners_Range "wikilink")
-  - [maxRadius:double\*](Spawners_Range "wikilink")
-  - [maxEntities:int\*](Spawners_Range "wikilink")
+  - [minRadius:double\*](Spawners-Range "wikilink")
+  - [maxRadius:double\*](Spawners-Range "wikilink")
+  - [maxEntities:int\*](Spawners-Range "wikilink")
   - [entity:enum\*](Entities "wikilink")
   - [trail:enum\*](Trails "wikilink")
   - cooldown:int\* duration of the cooldown of the portal
