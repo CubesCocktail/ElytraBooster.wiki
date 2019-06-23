@@ -23,7 +23,7 @@ particles can be found
 
 `trail: helix[:particle]` will create you an helix shaped trail, the
 default particle is FLAME, but you can change it simply adding the
-argument \[;particle\] after helix.
+argument \[:particle\] after helix.
 
 ### rainbow
 
