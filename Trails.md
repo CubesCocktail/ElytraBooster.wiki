@@ -12,16 +12,16 @@ portal boost process. Four type of trails are currently available:
 
 ### trail
 
-`trail: simple[;particle]` will create behind you a simple trail, the
+`trail: simple[:particle]` will create behind you a simple trail, the
 default particle is FIREWORKS\_SPARK, but you can chenge it simply by
-adding the argument \[;particle\] after simple, for example if you want
+adding the argument \[:particle\] after simple, for example if you want
 to use flame particles you can write `trail: simple;FLAME` Full list of
 particles can be found
 [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
 
 ### helix
 
-`trail: helix[;particle]` will create you an helix shaped trail, the
+`trail: helix[:particle]` will create you an helix shaped trail, the
 default particle is FLAME, but you can change it simply adding the
 argument \[;particle\] after helix.
 
