@@ -9,17 +9,19 @@ able to use ElytraBooster at its fullest\!
 
 ### Work with Boosters
 
-The concept of Boosters has been introduced in v1.2: a Booster is a general object that boosts a player flying with elytra. There are two types of Boosters available:
+The concept of Boosters has been introduced in v1.2: a Booster is a general object that boosts a player flying with elytra. There are three types of Boosters available:
 
 - [Portals](Portals "wikilink")
 - [Spawners](Spawners "wikilink")
+- [Pads](Pads"wikilink")
 
 ## List of Commands
 
   - `/eb help [page]` Print the help message.
   - `/eb reload` Reloads ElytraBooster config files.
-  - `/eb portal help [page]` Print the portal help message.
-  - `/eb spawner help [page]` Print the spawner help message.
+  - `/eb portal help [page]` Print the portals help message.
+  - `/eb spawner help [page]` Print the spawners help message.
+  - `/eb padhelp [page]` Print the pads help message.
 
 ## List of Permissions
 
@@ -126,6 +128,20 @@ is suggested only after taking a backup of it. The example of a
 spawner.yml file is:
 
 ` spawner1:`  
+`   world: world`  
+`   x: -129.0`  
+`   y: 154.0`  
+`   z: 137.0`  
+`   ...`
+
+### pads.yml
+
+pads.yml is a file that will store the informations about every
+pad that will be loaded in the server, the modification of this file
+is suggested only after taking a backup of it. The example of a
+pad.yml file is:
+
+` pad1:`  
 `   world: world`  
 `   x: -129.0`  
 `   y: 154.0`  
