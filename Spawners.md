@@ -71,6 +71,8 @@ the player that is executing the command location.
   - `/eb spawner set [id] [param:value,...]` Sets the params to the values given
     in input.
   - `/eb spawner near [radius]` List all the spawners within \[radius\] blocks.
+  - `/eb spawner disable [id]` Disable the spawner named \[id\].
+  - `/eb spawner enable [id]` Enable the spawner named \[id\].
 
 ## List of Parameters
 
