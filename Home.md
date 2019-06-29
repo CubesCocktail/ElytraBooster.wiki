@@ -13,7 +13,7 @@ The concept of Boosters has been introduced in v1.2: a Booster is a general obje
 
 - [Portals](Portals "wikilink")
 - [Spawners](Spawners "wikilink")
-- [Pads](Pads"wikilink")
+- [Pads](Pads "wikilink")
 
 ## List of Commands
 
