@@ -62,15 +62,17 @@ the player that is executing the command location.
 
 ## List of Pad Commands
 
-  - `/eb spawner help [page]` Print the help message.
-  - `/eb spawner list` List portals.
-  - `/eb spawner create [id]` Create a new spawner.
-  - `/eb spawner delete [id]` Deletes the given spawner.
-  - ` /eb spawner move [id]  `<x>`   `<y>`   `<z>  Move the spawner to your
+  - `/eb pad help [page]` Print the help message.
+  - `/eb pad list` List pads.
+  - `/eb pad create [id]` Create a new pad.
+  - `/eb pad delete [id]` Deletes the given pad.
+  - ` /eb pad move [id]  `<x>`   `<y>`   `<z>  Move the pad to your
     location or to the given coords, if present.
-  - `/eb spawner set [id] [param:value,...]` Sets the params to the values given
+  - `/eb pad set [id] [param:value,...]` Sets the params to the values given
     in input.
-  - `/eb spawner near [radius]` List all the spawners within \[radius\] blocks.
+  - `/eb pad near [radius]` List all the pads within \[radius\] blocks.
+  - `/eb pad disable [id]` Disable the pad named \[id\].
+  - `/eb pad enable [id]` Enable the pad named \[id\].
 
 ## List of Parameters
 
