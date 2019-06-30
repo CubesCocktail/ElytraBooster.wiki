@@ -107,3 +107,4 @@ portals.yml
   - cooldown:int\* duration of the cooldown of the portal
   - [sorter:enum\*](Sorters "wikilink")
   - [portalsUnion:List](Portals_Union "wikilink")
+  - [boostActions:List](Actions "wikilink")
