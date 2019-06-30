@@ -6,11 +6,11 @@ To define a list of actions to perform when this event is triggered, just add to
 
 ` booster1:`  
 `   world: world`  
-`   x: -129.0`
-`   ...`
-`   boostActions:`
-`   - action1`
-`   - action2`
-`   - ...`
+`   x: -129.0`  
+`   ...`  
+`   boostActions:`  
+`   - action1`  
+`   - action2`  
+`   - ...`  
 
 In this example, action1 and action2 are two actions whose syntax is defined in the following section
