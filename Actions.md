@@ -65,12 +65,12 @@ Here is a list of possible arguments given by events and placeholders that come 
 
 Since the arguments seems pretty difficult to explain, i'll add here an example of list of actions fully comprehensive:
 
-`myBooster:
-  world: myWorld
-  x: 100
-  y: 120
-  z: 130
-  boostActions:
-  - effect[player={player.name};type=speed;level=2]`
-  - sound[world={player.world};x={player.x};y={player.y};z={player.z};volume=20]
-  - particle[world={player.world};x={player.x};y={player.y};z={player.z};type=villager_happy]`
+`myBooster:`  
+`  world: myWorld`  
+`  x: 100`  
+`  y: 120`  
+`  z: 130`  
+`  boostActions:`  
+`  - effect[player={player.name};type=speed;level=2]`  
+`  - sound[world={player.world};x={player.x};y={player.y};z={player.z};volume=20]`  
+`  - particle[world={player.world};x={player.x};y={player.y};z={player.z};type=villager_happy]`  
