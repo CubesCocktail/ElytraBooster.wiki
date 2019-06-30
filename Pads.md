@@ -95,4 +95,4 @@ portals.yml
   - [horizontalVelocity:double\*](Vertical-Boost "wikilink")
   - [trail:enum\*](Trails "wikilink")
   - cooldown:int\* duration of the cooldown of the portal
-  - [visual:enum\*](Visual "wikilink")
+  - [visual:enum\*](Visuals "wikilink")
