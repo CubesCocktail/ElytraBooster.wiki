@@ -13,4 +13,50 @@ To define a list of actions to perform when this event is triggered, just add to
 `   - action2`  
 `   - ...`  
 
-In this example, action1 and action2 are two actions whose syntax is defined in the following section
+In this example, action1 and action2 are two actions whose syntax is defined in the following section.
+boostActions provides the support to placeholders that will extract informations about the player that has been boosted, the explanation of these placeholders can be found on a following section of this page
+
+### Actions ###
+
+The syntax of an action string is the following: actionType[param1=value1;param2=value2;...]
+
+The currently available types of actions are three, here they are listed with all their parameters, <sup>\!</sup> means that this parameter is required:
+
+- *effect* give a potion effect to a player
+  - *player:String<sup>\!</sup>* name of the player to apply the effect on
+  - *type:String* type of the effect to apply [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
+  - *duration:int* duration of the effect
+  - *level:int* level of the effect
+  - *particles:boolean* whether effect particles are visible
+  - *ambient:boolean* whether effect particles should be traslucid
+  - *icon:boolean* whether effect icon should be visible 
+- *particle* spawn particles in a location
+  - *world:String<sup>\!</sup>* world where to spawn particles
+  - *x:double<sup>\!</sup>* x coord
+  - *y:double<sup>\!</sup>* y coord
+  - *z:double<sup>\!</sup>* z coord
+  - *type:String* type of the particles, [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
+  - *count:int* number of particles to spawn
+  - *offset:double* offset of the location where the particles will be spawn
+  - *speed:double* speed of the particles
+  - *force:boolean* whether particles should be seen from far away
+- *sound* play a sound
+  - *world:String<sup>\!</sup>* world where to play sound
+  - *x:double<sup>\!</sup>* x coord
+  - *y:double<sup>\!</sup>* y coord
+  - *z:double<sup>\!</sup>* z coord
+  - *type:String* type of the sound, [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+  - *category:String* category of the sound, [list here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/SoundCategory.html)
+  - *pitch:double* pitch of the sound
+  - *volume:double* volume ot the sound
+
+### PlaceHolders ###
+
+Here is a list of possible arguments given by events and placeholders that come with them:
+
+- *player*
+  - *{player.name}:String* name of the player
+  - *{player.world}:String* world of the player
+  - *{player.x}:String* x coord of the player
+  - *{player.y}:String* y coord of the player
+  - *{player.z}:String* z coord of the player
