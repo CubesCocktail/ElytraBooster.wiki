@@ -1,4 +1,4 @@
-Entities are the cool packages spawned by spawners. Two types of entities are currently available:
+Entities are the cool packages spawned by spawners. Three types of entities are currently available:
 
   - *firework*
   - *mushroom*
