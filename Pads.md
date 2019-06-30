@@ -96,3 +96,4 @@ portals.yml
   - [trail:enum\*](Trails "wikilink")
   - cooldown:int\* duration of the cooldown of the portal
   - [visual:enum\*](Visuals "wikilink")
+  - [boostActions:List](Actions "wikilink")
