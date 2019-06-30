@@ -24,31 +24,31 @@ The currently available types of actions are three, here they are listed with al
 
 - *effect* give a potion effect to a player
   - *player:String<sup>\!</sup>* name of the player to apply the effect on
-  - *type:String* type of the effect to apply [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html)
-  - *duration:int* duration of the effect
-  - *level:int* level of the effect
-  - *particles:boolean* whether effect particles are visible
-  - *ambient:boolean* whether effect particles should be traslucid
-  - *icon:boolean* whether effect icon should be visible 
+  - *type:String* type of the effect to apply [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html), default *increase_damage*
+  - *duration:int* duration of the effect, default *20*
+  - *level:int* level of the effect, default *0*
+  - *particles:boolean* whether effect particles are visible, default *true*
+  - *ambient:boolean* whether effect particles should be traslucid, default *true*
+  - *icon:boolean* whether effect icon should be visible, default *true*
 - *particle* spawn particles in a location
   - *world:String<sup>\!</sup>* world where to spawn particles
   - *x:double<sup>\!</sup>* x coord
   - *y:double<sup>\!</sup>* y coord
   - *z:double<sup>\!</sup>* z coord
-  - *type:String* type of the particles, [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html)
-  - *count:int* number of particles to spawn
-  - *offset:double* offset of the location where the particles will be spawn
-  - *speed:double* speed of the particles
-  - *force:boolean* whether particles should be seen from far away
+  - *type:String* type of the particles, [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html), default *flame*
+  - *count:int* number of particles to spawn, default *1*
+  - *offset:double* offset of the location where the particles will be spawn, default *0*
+  - *speed:double* speed of the particles, default *0*
+  - *force:boolean* whether particles should be seen from far away, default *false*
 - *sound* play a sound
   - *world:String<sup>\!</sup>* world where to play sound
   - *x:double<sup>\!</sup>* x coord
   - *y:double<sup>\!</sup>* y coord
   - *z:double<sup>\!</sup>* z coord
   - *type:String* type of the sound, [list here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
-  - *category:String* category of the sound, [list here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/SoundCategory.html)
-  - *pitch:double* pitch of the sound
-  - *volume:double* volume ot the sound
+  - *category:String* category of the sound, [list here], default *block_anvil_break*(https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/SoundCategory.html), default *master*
+  - *pitch:double* pitch of the sound, default *1.0*
+  - *volume:double* volume ot the sound, default *20*
 
 ### PlaceHolders ###
 
@@ -60,3 +60,17 @@ Here is a list of possible arguments given by events and placeholders that come 
   - *{player.x}:String* x coord of the player
   - *{player.y}:String* y coord of the player
   - *{player.z}:String* z coord of the player
+
+### Example ###
+
+Since the arguments seems pretty difficult to explain, i'll add here an example of list of actions fully comprehensive:
+
+`myBooster:
+  world: myWorld
+  x: 100
+  y: 120
+  z: 130
+  boostActions:
+  - effect[player={player.name};type=speed;level=2]`
+  - sound[world={player.world};x={player.x};y={player.y};z={player.z};volume=20]
+  - particle[world={player.world};x={player.x};y={player.y};z={player.z};type=villager_happy]`
