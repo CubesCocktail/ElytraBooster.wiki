@@ -1,4 +1,4 @@
-The velocity of the boost depends on three portal parameters:
+The velocity of the boost depends on three booster parameters:
 boostDuration, initialVelocity and finalVelocity.
 
   - *boostDuration* is the duration in ticks of the boost process
