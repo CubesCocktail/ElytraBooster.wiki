@@ -91,8 +91,8 @@ portals.yml
   - x:double<sup>\!</sup> x coord of the spawner center
   - y:double<sup>\!</sup> y coord of the spawner center
   - z:double<sup>\!</sup> z coord of the spawner center
-  - [verticalVelocity:double\*](Vertical_Boost "wikilink")
-  - [horizontalVelocity:double\*](Vertical_Boost "wikilink")
+  - [verticalVelocity:double\*](Vertical-Boost "wikilink")
+  - [horizontalVelocity:double\*](Vertical-Boost "wikilink")
   - [trail:enum\*](Trails "wikilink")
   - cooldown:int\* duration of the cooldown of the portal
   - [visual:enum\*](Visual "wikilink")
