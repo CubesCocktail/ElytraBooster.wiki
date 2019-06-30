@@ -21,7 +21,7 @@ The concept of Boosters has been introduced in v1.2: a Booster is a general obje
   - `/eb reload` Reloads ElytraBooster config files.
   - `/eb portal help [page]` Print the portals help message.
   - `/eb spawner help [page]` Print the spawners help message.
-  - `/eb padhelp [page]` Print the pads help message.
+  - `/eb pad help [page]` Print the pads help message.
 
 ## List of Permissions
 
