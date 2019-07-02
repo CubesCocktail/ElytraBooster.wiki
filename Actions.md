@@ -49,6 +49,15 @@ The currently available types of actions are three, here they are listed with al
   - *category:String* category of the sound, [list here], default *block_anvil_break*(https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/SoundCategory.html), default *master*
   - *pitch:double* pitch of the sound, default *1.0*
   - *volume:double* volume ot the sound, default *20*
+- *heal* heals a player
+  - *player:String<sup>\!</sup>* player to be healed
+  - *amount:int* amount to heal, default *2*
+- *damage* damages a player
+  - *player:String<sup>\!</sup>* player to be damaged
+  - *amount:int* amount to damage, default *2*
+- *message* sends a message to a player
+  - *player:String<sup>\!</sup>* player to send the message to
+  - *message:String<sup>\!</sup>* message to send, you can use color codes
 
 ### PlaceHolders ###
 
