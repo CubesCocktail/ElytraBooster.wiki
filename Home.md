@@ -51,23 +51,23 @@ updateChecker: true
 version: 2.0
 ```
 
-### portals.yml
+### portal.yml
 
-portals.yml is a file that will store the informations about every
+portal.yml is a file that will store the informations about every
 portal that will be loaded in the server, the modification of this file
 is suggested only after taking a backup of it. If possible using the ingame GUI is better.
 
 
-### spawners.yml
+### spawner.yml
 
-spawners.yml is a file that will store the informations about every
+spawner.yml is a file that will store the informations about every
 spawnerthat will be loaded in the server, the modification of this file
 is suggested only after taking a backup of it. If possible using the ingame GUI is better.
 spawner.yml file is:
 
-### pads.yml
+### pad.yml
 
-pads.yml is a file that will store the informations about every
+pad.yml is a file that will store the informations about every
 pad that will be loaded in the server, the modification of this file
 is suggested only after taking a backup of it. If possible using the ingame GUI is better.
 
