@@ -28,12 +28,12 @@ To delete a portal you need to type the command `/eb portal list`, this will ope
 
 You can modify portal parameters ingame throught a really comfy GUI that will be opened throught the commands /eb portal list/near: these commands will open an inventory where all the selected portals will be listed, from here with a left click you will enter the portal settings panel, where you will be able to modify every parameter throught some clicks.
 
-### Modify portals.yml
+### Modify portal.yml
 
-To modify the portal parameters directly in the portals.yml
+To modify the portal parameters directly in the portal.yml
 configuration file you need to strictly follow the yml syntax, or the
 plugin won't be able to load the portals from the configuration. It's
-recommended to take a backup of a good portals.yml file before making
+recommended to take a backup of a good portal.yml file before making
 massive modifications.
 
 ## List of Portal Commands
