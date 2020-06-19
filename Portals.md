@@ -19,7 +19,6 @@ boosted, this permission is set to true by default.
 
 ### Delete a portal
 
-As everything that's amazing, portal life comes to an end, sad but true.
 To delete a portal you need to type the command `/eb portal list`, this will open the portal list. At this point you just need to right click the portal you want to delete.
 
 ## Modifying a portal
@@ -38,7 +37,6 @@ massive modifications.
 
 ## List of Portal Commands
 
-  - `/eb portal help [page]` Print the help message.
-  - `/eb portal list[page]` List portals, use argument \[page\] to print other
-    pages.
+  - `/eb portal help` Print the help message.
+  - `/eb portal list` List portals.
   - `/eb portal near [radius]` List all the portals within \[radius\] blocks.
