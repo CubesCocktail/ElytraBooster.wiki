@@ -17,7 +17,6 @@ boosted, this permission is set to true by default.
 
 ### Delete a pad
 
-As everything that's amazing, pad life comes to an end, sad but true.
 To delete a pad you need to type the command `/eb pad list`, this will open the pad list. At this point you just need to right click the pad you want to delete.
 
 ## Modifying a pad
