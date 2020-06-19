@@ -14,6 +14,7 @@ A Booster is a general object that boosts a player flying with elytra. There are
 - [Portals](Portals "wikilink")
 - [Spawners](Spawners "wikilink")
 - [Pads](Pads "wikilink")
+- [Items](Items "wikilink")
 
 ## List of Commands
 
