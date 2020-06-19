@@ -36,7 +36,6 @@ massive modifications.
 
 ## List of Pad Commands
 
-  - `/eb pad help [page]` Print the help message.
-  - `/eb pad list[page]` List pads, use argument \[page\] to print other
-    pages.
+  - `/eb pad help` Print the help message.
+  - `/eb pad list` List pads.
   - `/eb pad near [radius]` List all the pads within \[radius\] blocks.
