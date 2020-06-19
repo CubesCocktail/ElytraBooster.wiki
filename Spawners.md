@@ -19,7 +19,6 @@ boosted, this permission is set to true by default.
 
 ### Delete a spawner
 
-As everything that's amazing, spawner life comes to an end, sad but true.
 To delete a spawner you need to type the command `/eb spawner list`, this will open the spawner list. At this point you just need to right click the spawner you want to delete.
 
 ## Modifying a spawner
@@ -38,7 +37,6 @@ massive modifications.
 
 ## List of Spawner Commands
 
-  - `/eb spawner help [page]` Print the help message.
-  - `/eb spawner list[page]` List spawners, use argument \[page\] to print other
-    pages.
+  - `/eb spawner help]` Print the help message.
+  - `/eb spawner list` List spawners.
   - `/eb spawner near [radius]` List all the spawners within \[radius\] blocks.
